@@ -3,7 +3,7 @@
 
 🌱 I’m learning DSA
 
-💬 Ask me about front-end development Stack
+💬 Ask me about front-end development.
 
 📫 How to reach me vhetanjanjalkar791@gmail.com
 <!---
