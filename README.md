@@ -5,7 +5,7 @@
 
 💬 Ask me about front-end development.
 
-📫 How to reach me vhetanjanjalkar791@gmail.com
+📫 How to reach me chetanjanjalkar791@gmail.com
 <!---
 Chetanjanjalkar791/Chetanjanjalkar791 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
