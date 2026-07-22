@@ -17,7 +17,7 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 3rd year **B.Tech Computer Science** student at GHRCEM, Jalgaon | **7.80 CGPA**
+- 🎓 Final year **B.Tech Computer Science** student at GHRCEM, Jalgaon | **7.80 CGPA**
 - 💼 **AI Intern** at **Microsoft & Edunet** — building scalable AI-powered solutions
 - 🔭 Currently building **[BuildMind](https://github.com/Chetanjanjalkar791/-BuildMind-AI-Platform)** — an AI Developer Platform
 - 🌱 Actively levelling up in **Data Structures & Algorithms**
