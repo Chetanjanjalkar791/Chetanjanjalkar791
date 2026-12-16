@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 84" width="900" height="84" role="img" aria-label="Footer Wave">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#13141f"/>
+      <stop offset="50%" stop-color="#1a1b27"/>
+      <stop offset="100%" stop-color="#13141f"/>
+    </linearGradient>
+    <linearGradient id="fWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#bb9af7" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0.25"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="0" y="0" width="900" height="84" rx="12" ry="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#fClip)">
+    <rect x="0" y="0" width="900" height="84" fill="url(#fBg)"/>
+    <path fill="url(#fWave)">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,48 C220,24 410,66 640,38 C760,24 840,52 900,40 L900,84 L0,84 Z;
+                M0,38 C210,64 430,22 650,48 C770,62 840,28 900,44 L900,84 L0,84 Z;
+                M0,48 C220,24 410,66 640,38 C760,24 840,52 900,40 L900,84 L0,84 Z"/>
+    </path>
+    <text x="450" y="47" text-anchor="middle" fill="#c0caf5" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600">
+      Let's build something intelligent together ⚡
+    </text>
+  </g>
+  <rect x="0.75" y="0.75" width="898.5" height="82.5" rx="11.5" ry="11.5" fill="none" stroke="#292e42" stroke-width="1.5"/>
+</svg>

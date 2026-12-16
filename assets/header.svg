@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="900" height="190" role="img" aria-label="Chetan Janjalkar Header Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#13141f"/>
+      <stop offset="55%" stop-color="#1a1b27"/>
+      <stop offset="100%" stop-color="#1f2335"/>
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#bb9af7" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#7dcfff" stop-opacity="0.20"/>
+      <stop offset="50%" stop-color="#7aa2f7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#bb9af7" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#7aa2f7"/>
+      <stop offset="65%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="900" height="190" rx="16" ry="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="900" height="190" fill="url(#bgGrad)"/>
+
+    <!-- Subtle animated glowing orbs -->
+    <circle cx="140" cy="48" r="2.2" fill="#7aa2f7" opacity="0.7">
+      <animate attributeName="cy" values="48;36;48" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="760" cy="54" r="2.5" fill="#bb9af7" opacity="0.6">
+      <animate attributeName="cy" values="54;68;54" dur="5.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.25;0.85;0.25" dur="5.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="820" cy="112" r="1.8" fill="#7dcfff" opacity="0.6">
+      <animate attributeName="cy" values="112;98;112" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="88" cy="118" r="1.8" fill="#9ece6a" opacity="0.5">
+      <animate attributeName="cy" values="118;104;118" dur="4.1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.75;0.2" dur="4.1s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Animated Wave Layer 1 -->
+    <path fill="url(#waveGrad1)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M0,145 C180,115 320,170 490,142 C660,114 770,162 900,136 L900,190 L0,190 Z;
+                M0,138 C160,168 350,118 520,146 C690,174 790,124 900,148 L900,190 L0,190 Z;
+                M0,145 C180,115 320,170 490,142 C660,114 770,162 900,136 L900,190 L0,190 Z"/>
+    </path>
+
+    <!-- Animated Wave Layer 2 -->
+    <path fill="url(#waveGrad2)">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0,156 C200,178 360,130 540,158 C710,182 810,136 900,154 L900,190 L0,190 Z;
+                M0,150 C190,128 340,176 510,148 C680,122 800,172 900,146 L900,190 L0,190 Z;
+                M0,156 C200,178 360,130 540,158 C710,182 810,136 900,154 L900,190 L0,190 Z"/>
+    </path>
+
+    <!-- Header Text -->
+    <text x="450" y="76" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="0.4">
+      Hi 👋, I'm Chetan Janjalkar
+    </text>
+
+    <!-- Animated Accent Underline -->
+    <rect x="275" y="92" width="350" height="2.5" rx="1.25" fill="url(#accentLine)">
+      <animate attributeName="width" values="220;380;220" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="340;260;340" dur="5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Subtitle -->
+    <text x="450" y="122" text-anchor="middle" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="500">
+      AI Full-Stack Developer (MERN)  •  Final-Year B.E. CE @ GHRCEM Jalgaon
+    </text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="898.5" height="188.5" rx="15.5" ry="15.5" fill="none" stroke="#292e42" stroke-width="1.5"/>
+</svg>
